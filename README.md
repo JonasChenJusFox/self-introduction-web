@@ -9,7 +9,7 @@
 - [SignBridge](https://github.com/JonasChenJusFox/SignBridge) — Apr 2, 2026–Apr 16, 2026
 - [pypl-games](https://github.com/JonasChenJusFox/pypl-games) — Mar 10, 2026–Mar 31, 2026
 - [Fitflow](https://github.com/JonasChenJusFox/fitflow) — Feb 12, 2026–Mar 15, 2026
-- [KYG machinery Ltd. web](https://github.com/AndyChen0513/kygmachinery-web) — Website development internship, May 2025–Aug 2025
+- [KYG machinery Ltd. web](https://kygmachinery.com/) — Website development internship, May 2025–Aug 2025. The source repository is private and cannot be viewed publicly.
 
 ## Preview
 

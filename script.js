@@ -43,6 +43,8 @@ const translations = {
     "projects.kyg.label": "Website Development Internship · The company's official website platform",
     "projects.kyg.copy":
       "Built an Astro and Cloudflare Workers company website, using D1/R2 for CMS data, product assets, bilingual catalog pages, and admin workflows",
+    "projects.kyg.repositoryNote": "The source repository is private and cannot be viewed publicly.",
+    "projects.kyg.website": "Visit website",
     "projects.catch.label": "A programming learning platform based on gamification interaction",
     "projects.catch.copy":
       "Built a Dockerized full-stack learning platform with FastAPI microservices, MongoDB persistence, and a React/Vite frontend",
@@ -129,6 +131,8 @@ const translations = {
     "projects.kyg.label": "网站开发实习 · 公司官网平台",
     "projects.kyg.copy":
       "基于 Astro 和 Cloudflare Workers 开发企业官网，使用 D1/R2 支撑 CMS 数据、产品图片资产、中英文目录页和后台管理流程",
+    "projects.kyg.repositoryNote": "代码仓库为私有，无法公开查看。",
+    "projects.kyg.website": "访问官网",
     "projects.catch.label": "基于游戏化交互的编程学习平台",
     "projects.catch.copy":
       "基于 Docker 编排 FastAPI 微服务、MongoDB 持久化与 React/Vite 前端，实现编程学习平台的核心服务集成",
